@@ -10,7 +10,7 @@ a release is a new combination of matchbox version and ch-elm IG version.
 
 | File | Purpose |
 | --- | --- |
-| `Dockerfile` | `FROM europe-west6-docker.pkg.dev/ahdis-ch/ahdis/matchbox:vX.Y.Z`, the matchbox base image |
+| `Dockerfile` | `FROM ghcr.io/ahdis/matchbox:vX.Y.Z`, the matchbox base image |
 | `src/ch.fhir.ig.ch-elm.tgz` | the ch-elm IG package that gets installed into the image |
 | `src/application.yaml` | matchbox config; the ch-elm version appears in **two** places (`hapi.fhir.implementationguides.chelm.version` and `matchbox.fhir.context.igsPreloaded`) |
 | `changelog.md` | release history, newest entry first |

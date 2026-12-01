@@ -1,4 +1,4 @@
-FROM europe-west6-docker.pkg.dev/ahdis-ch/ahdis/matchbox:v5.0.0-rc6
+FROM ghcr.io/ahdis/matchbox:v5.0.0
 
 COPY ./src/application.yaml /config
 COPY ./src/*.tgz /
