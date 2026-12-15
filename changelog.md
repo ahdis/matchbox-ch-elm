@@ -1,3 +1,7 @@
+1.16.0-5.0.1 2026/12/15
+- matchbox v5.0.1
+- ch.fhir.ig.ch-elm#1.16.0
+
 1.16.0-5.0.0 2026/12/01
 - matchbox v5.0.0
 - ch.fhir.ig.ch-elm#1.16.0
