@@ -19,7 +19,7 @@ matchbox:
       txUseEcosystem: false
       httpReadOnly: true
       suppressError:
-        ch.fhir.ig.ch-elm:
+        hl7.fhir.eu.laboratory#0.1.1:
           - "http://hl7.eu/fhir/laboratory/StructureDefinition/Bundle-eu-lab#dr-comp-type"
       suppressWarnInfo:
         hl7.fhir.r4.core#4.0.1:
