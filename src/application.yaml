@@ -18,6 +18,9 @@ matchbox:
       txServer: http://localhost:${server.port}/matchboxv3/tx
       txUseEcosystem: false
       httpReadOnly: true
+      suppressError:
+        ch.fhir.ig.ch-elm:
+          - "http://hl7.eu/fhir/laboratory/StructureDefinition/Bundle-eu-lab#dr-comp-type"
       suppressWarnInfo:
         hl7.fhir.r4.core#4.0.1:
           - "Constraint failed: dom-6:"
