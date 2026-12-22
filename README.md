@@ -40,7 +40,7 @@ Releases up to `1.15.1-cibuild2` used a separate version number (e.g. `1.15.6`).
 
 | Error | Since | Why | Remove |
 | --- | --- | --- | --- |
-| `dr-comp-type` of `Bundle-eu-lab` | `1.16.0-5.0.2-r2` | Since matchbox 5.0.1, documents fail when the codings of `Composition.type` and `DiagnosticReport.code` differ in an element such as `version` or `display` ([#18](https://github.com/ahdis/matchbox-ch-elm/issues/18)) | when the labs have fixed their documents. It ends by itself when ch-elm no longer uses `hl7.fhir.eu.laboratory#0.1.1` |
+| `dr-comp-type` of `Bundle-eu-lab` | `1.16.0-5.0.3` | Since matchbox 5.0.1, documents fail when the codings of `Composition.type` and `DiagnosticReport.code` differ in an element such as `version` or `display` ([#18](https://github.com/ahdis/matchbox-ch-elm/issues/18)) | when the labs have fixed their documents. It ends by itself when ch-elm no longer uses `hl7.fhir.eu.laboratory#0.1.1` |
 
 Senders don't see a suppressed error. To validate without the configured suppressions, add `suppressErrors=none` to the
 request, e.g. `$validate?profile=http://fhir.ch/ig/ch-elm/StructureDefinition/PublishDocumentReference&suppressErrors=none`.
