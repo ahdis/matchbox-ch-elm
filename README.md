@@ -71,3 +71,22 @@ Images up to `1.15.1-5.0.0-rc2` listen on port 80 instead of 8080, run them with
 
 Releases up to `1.15.1-cibuild` are also in the Google Artifact Registry
 (`europe-west6-docker.pkg.dev/ahdis-ch/ahdis/matchbox-ch-elm:<version>`), newer ones only on ghcr.io.
+
+## SBOM of the image
+
+Releases after `1.16.0-5.0.2` carry an SPDX SBOM per platform as an attestation: the operating system packages, the
+Java runtime and the Java libraries. To save the one for amd64:
+
+```
+docker buildx imagetools inspect ghcr.io/ahdis/matchbox-ch-elm:<release> --format '{{ json (index .SBOM "linux/amd64").SPDX }}' > sbom.spdx.json
+```
+
+Use `linux/arm64` for the arm64 image.
+
+To check it for known vulnerabilities, use a scanner that reads the operating system from it, such as
+[Grype](https://github.com/anchore/grype) (`grype sbom:sbom.spdx.json`). `trivy sbom` doesn't find the operating
+system in this SBOM (it warns `Unsupported os`) and checks only the Java libraries. With Trivy, scan the image itself:
+
+```
+trivy image ghcr.io/ahdis/matchbox-ch-elm:<release>
+```

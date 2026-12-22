@@ -61,6 +61,7 @@ jobs:
       output: image
       push: true
       platforms: linux/amd64,linux/arm64
+      sbom: true
       labels: org.opencontainers.image.source=https://github.com/${{ github.repository }}
       build-args: |
         GITHUB_SHA=${{ github.sha }}
