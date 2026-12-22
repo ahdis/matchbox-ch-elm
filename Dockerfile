@@ -1,4 +1,4 @@
-FROM ghcr.io/ahdis/matchbox:v5.0.2
+FROM ghcr.io/ahdis/matchbox:v5.0.3
 
 COPY ./src/application.yaml /config
 COPY ./src/*.tgz /

@@ -63,7 +63,7 @@ by release, by `<ch-elm version>-<matchbox version>` (the latest build of it, in
 version (its latest stable build)
 
 ```
-docker run -d --name matchbox-ch-elm -p 8080:8080 ghcr.io/ahdis/matchbox-ch-elm:1.16.0-5.0.2
+docker run -d --name matchbox-ch-elm -p 8080:8080 ghcr.io/ahdis/matchbox-ch-elm:1.16.0-5.0.3
 docker run -d --name matchbox-ch-elm -p 8080:8080 ghcr.io/ahdis/matchbox-ch-elm:1.16.0
 ```
 
